@@ -1,3 +1,7 @@
+
+![image](https://github.com/matanmaron/Zikaron/assets/38442407/c43109a1-ac33-430a-b224-ee7941d46f97)
+
+
 Matan Maron's Timed Memory Game is a digital adaptation of the classic memory card game developed by indie game developer Matan Maron using the Unity game engine. This version of the game adds an exciting twist by incorporating a timer, challenging players to match pairs of cards within a limited time frame.
 
 Overview
