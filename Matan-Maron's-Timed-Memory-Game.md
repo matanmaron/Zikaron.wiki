@@ -4,7 +4,7 @@
 
 Matan Maron's Timed Memory Game is a digital adaptation of the classic memory card game developed by indie game developer Matan Maron using the Unity game engine. This version of the game adds an exciting twist by incorporating a timer, challenging players to match pairs of cards within a limited time frame.
 
-Overview
+**Overview**
 Matan Maron's Timed Memory Game retains the core mechanics of the traditional memory card game while introducing a sense of urgency with the inclusion of a countdown timer. Players must race against the clock to uncover matching pairs of cards, adding an element of strategy and excitement to the gameplay.
 
 Gameplay
